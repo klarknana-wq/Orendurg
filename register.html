@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация — Открой Оренбуржье</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-box">
+                <a href="index.html">
+                    <img src="./images/logo.png" alt="Логотип" id="logo">
+                    <span>Достопримечательности <br>Оренбургской области</span>
+                </a>
+            </div>
+
+            <div class="search-box">
+                <span class="search-label">Поиск</span>
+                <input type="text" placeholder="Найти достопримечательность">
+                <a href="index.html#popular-section" class="search-btn">Найти</a>
+            </div>
+
+            <nav class="header-actions">
+                <a href="index.html#popular-section" class="nav-button">Популярные достопримечательности</a>
+                <a href="profile.html" class="nav-button">Личный кабинет</a>
+                <a href="login.html" class="nav-button">Войти</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="auth-container">
+            <h1 class="auth-title">Регистрация</h1>
+
+            <form id="register-form" class="auth-form" action="profile.html">
+                <label for="reg-email">E-mail *</label>
+                <input type="email" id="reg-email" value="ivanov@mail.ru" required>
+                <span class="msg-success">Корректный формат e-mail</span>
+                <label for="reg-surname">Фамилия </label>
+                <input type="text" id="reg-surname" placeholder="Введите фамилию" required>
+                <span class="msg-error"> Обязательное поле не заполнено</span>
+
+                <label for="reg-name">Имя</label>
+                <input type="text" id="reg-name" placeholder="Введите имя" required>
+
+                <label for="reg-birth">Дата рождения (необязательно)</label>
+                <input type="date" id="reg-birth">
+                <label for="reg-phone">Номер телефона (необязательно)</label>
+                <input type="tel" id="reg-phone"  placeholder="+70000000000">
+                <span class="msg-warning">Некорректный формат номера телефона</span>
+
+                <label for="reg-pass">Пароль </label>
+                <input type="password" id="reg-pass" placeholder="Придумайте пароль" required>
+
+                <label for="reg-pass-repeat">Повтор пароля </label>
+                <input type="password" id="reg-pass-repeat" placeholder="Повторите пароль" required>
+
+                <label class="checkbox-label">
+                    <input type="checkbox" required>
+                    Согласен на обработку персональных данных 
+                </label>
+
+                <button type="submit" class="submit-button">Зарегистрироваться</button>
+            </form>
+
+            <div class="auth-links">
+                <a href="login.html">Уже есть аккаунт? Войти</a>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

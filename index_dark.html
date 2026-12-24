@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Открой Оренбуржье — Тёмная тема</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark-theme">
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-box">
+                <a href="index_dark.html">
+                    <img src="./images/logo.png" alt="Логотип" id="logo">
+                    <span>Достопримечательности <br>Оренбургской области</span>
+                </a>
+            </div>
+
+            <div id="search-section" class="search-box">
+                <span class="search-label">Поиск</span>
+                <input type="text" id="search-input" placeholder="Найти достопримечательность">
+                <a href="#popular-section" id="search-button" class="search-btn">Найти</a>
+            </div>
+
+            <nav id="main-nav" class="header-actions">
+                <a href="#search-section" id="go-to-search" class="nav-button">Поиск достопримечательностей</a>
+                <a href="#popular-section" id="nav-catalog" class="nav-button">Популярные достопримечательности</a>
+                <a href="profile.html" id="nav-profile" class="nav-button">Личный кабинет</a>
+                <a href="register.html" id="nav-register" class="nav-button">Регистрация</a>
+                <a href="login.html" id="nav-login" class="nav-button">Войти</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-layout">
+        <aside class="sidebar">
+            <ul class="category-list">
+                <li><a href="#">Природные</a></li>
+                <li><a href="#">Театры</a></li>
+                <li><a href="#">Музеи</a></li>
+                <li><a href="#">Статуи</a></li>
+            </ul>
+        </aside>
+
+        <main id="popular-section" class="cards-list">
+            <article class="landmark-card">
+                <div class="card-image">
+                    <a href="landmark.html" class="card-image-link">
+                        <img src="./images/1.png" alt="Ландшафтный парк Луна">
+                    </a>
+                </div>
+                <div class="card-content">
+                    <h2 class="place-title">
+                        <a href="landmark.html">Ландшафтный парк «Луна»</a>
+                    </h2>
+                    <div class="card-details">
+                        <span class="place-category">Природный объект</span>
+                        <a href="landmark.html" class="details-link">Подробнее</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="landmark-card">
+                <div class="card-image">
+                    <a href="landmark.html" class="card-image-link">
+                        <img src="./images/2.png" alt="Национальный парк Бузулукский бор">
+                    </a>
+                </div>
+                <div class="card-content">
+                    <h2 class="place-title">
+                        <a href="landmark.html">Национальный парк «Бузулукский бор»</a>
+                    </h2>
+                    <div class="card-details">
+                        <span class="place-category">Природный объект </span>
+                        <a href="landmark.html" class="details-link">Подробнее</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="landmark-card">
+                <div class="card-image">
+                    <a href="landmark.html" class="card-image-link">
+                        <img src="./images/3.png" alt="Оренбургский театр драмы им. М. Горького">
+                    </a>
+                </div>
+                <div class="card-content">
+                    <h2 class="place-title">
+                        <a href="landmark.html">Оренбургский театр драмы им. М. Горького</a>
+                    </h2>
+                    <div class="card-details">
+                        <span class="place-category">Памятник архитектуры</span>
+                        <a href="landmark.html" class="details-link">Подробнее</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="landmark-card">
+                <div class="card-image">
+                    <a href="landmark.html" class="card-image-link">
+                        <img src="./images/4.png" alt="Музей истории Оренбурга">
+                    </a>
+                </div>
+                <div class="card-content">
+                    <h2 class="place-title">
+                        <a href="landmark.html">Музей истории Оренбурга</a>
+                    </h2>
+                    <div class="card-details">
+                        <span class="place-category">Музей</span>
+                        <a href="landmark.html" class="details-link">Подробнее</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="landmark-card">
+                <div class="card-image">
+                    <a href="landmark.html" class="card-image-link">
+                        <img src="./images/5.png" alt="Мечеть Хусаиния">
+                    </a>
+                </div>
+                <div class="card-content">
+                    <h2 class="place-title">
+                        <a href="landmark.html">Мечеть «Хусаиния»</a>
+                    </h2>
+                    <div class="card-details">
+                        <span class="place-category">Религиозное сооружение</span>
+                        <a href="landmark.html" class="details-link">Подробнее</a>
+                    </div>
+                </div>
+            </article>
+        </main>
+    </div>
+
+    <footer id="footer">
+        <p>Телефон: 8-800-765-43-21</p>
+        <p>E-mail: info@orenlandmarks.ru</p>
+        <nav class="footer-nav">
+            <a href="index.html">главная</a>
+            <a href="login.html">вход</a>
+            <a href="register.html">регистрация</a>
+            <a href="profile.html">личный кабинет</a>
+            <a href="landmark.html">страница достопримечательности</a>
+            <a href="admin.html">административная панель</a>
+            <a href="index_dark.html">главная - тёмная тема</a>
+        </nav>
+    </footer>
+
+</body>
+
+</html>

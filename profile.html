@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет — Открой Оренбуржье</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-box">
+                <a href="index.html">
+                    <img src="./images/logo.png" alt="Логотип" id="logo">
+                    <span>Достопримечательности <br>Оренбургской области</span>
+                </a>
+            </div>
+
+            <nav class="header-actions">
+                <a href="index.html#popular-section" class="nav-button">Популярные достопримечательности</a>
+                <a href="index_dark.html" class="nav-button">Тёмная тема главной</a>
+                <a href="index.html" class="nav-button">Выйти</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="profile-layout">
+        <div class="profile-left">
+            <section class="profile-box">
+                <h2>Личные данные</h2>
+                <p><strong>Фамилия:</strong> Иванов</p>
+                <p><strong>Имя:</strong> Иван</p>
+                <p><strong>E-mail:</strong> IvanovIvan@mail.ru</p>
+                <p><strong>Дата рождения:</strong> 1.01.2000</p>
+                <p><strong>Телефон:</strong> +7000000000</p>
+            </section>
+
+            <section class="profile-box">
+                <h2>Добавить достопримечательность</h2>
+                <form class="auth-form" action="#">
+                    <label for="place-name">Название достопримечательности *</label>
+                    <input type="text" id="place-name" placeholder="Например: Караван-Сарай" required>
+
+                    <label for="place-cat">Категория *</label>
+                    <select id="place-cat" required>
+                        <option value="">Выберите категорию</option>
+                        <option>Памятник архитектуры</option>
+                        <option>Природный объект</option>
+                        <option>Музей</option>
+                        <option>Историческое место</option>
+                        <option>Религиозное сооружение</option>
+                        <option>Другое</option>
+                    </select>
+
+                    <label for="place-desc">Описание достопримечательности *</label>
+                    <textarea id="place-desc" rows="4" placeholder="Расскажите об этом месте..." required></textarea>
+
+                    <label for="place-photo">Загрузить изображение *</label>
+                    <input type="file" id="place-photo" accept="image/*" required>
+
+                    <button type="submit" class="submit-button">Отправить на модерацию</button>
+                </form>
+            </section>
+        </div>
+
+        <section class="cards-list">
+            <h2>Мои достопримечательности</h2>
+
+            <article class="landmark-card">
+                <div class="card-image">
+                    <img src="./images/1.png" alt="Ландшафтный парк Луна">
+                </div>
+                <div class="card-content">
+                    <h3 class="place-title">Ландшафтный парк «Луна»</h3>
+                    <p>Дата добавления: 12.12.2026</p>
+                    <div class="card-details">
+                        <span class="status approved">Статус: одобрена</span>
+                        <a href="#" class="details-link">Редактировать</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="landmark-card">
+                <div class="card-image">
+                    <img src="./images/2.png" alt="Бузулукский бор">
+                </div>
+                <div class="card-content">
+                    <h3 class="place-title">Национальный парк «Бузулукский бор»</h3>
+                    <p>Дата добавления: 18.12.2026</p>
+                    <div class="card-details">
+                        <span class="status pending">Статус: на проверке</span>
+                        <a href="#" class="details-link">Редактировать</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="landmark-card">
+                <div class="card-image">
+                    <img src="./images/3.png" alt="Театр драмы">
+                </div>
+                <div class="card-content">
+                    <h3 class="place-title">Оренбургский театр драмы им. М. Горького</h3>
+                    <p>Дата добавления: 20.12.2026</p>
+                    <div class="card-details">
+                        <span class="status rejected">Статус: отклонена</span>
+                        <a href="#" class="details-link">Редактировать</a>
+                    </div>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <p>Телефон: 8-800-765-43-21</p>
+        <p>E-mail: info@orenlandmarks.ru</p>
+        <nav class="footer-nav">
+            <a href="index.html">главная</a>
+            <a href="login.html">вход</a>
+            <a href="register.html">регистрация</a>
+            <a href="profile.html">личный кабинет</a>
+            <a href="landmark.html">страница достопримечательности</a>
+            <a href="admin.html">административная панель</a>
+            <a href="index_dark.html">главная - тёмная тема</a>
+        </nav>
+    </footer>
+</body>
+
+</html>

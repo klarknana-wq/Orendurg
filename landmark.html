@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ландшафтный парк «Луна» — Открой Оренбуржье</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="print-welcome">Добро пожаловать!</div>
+
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-box">
+                <a href="index.html">
+                    <img src="./images/logo.png" alt="Логотип" id="logo">
+                    <span>Достопримечательности <br>Оренбургской области</span>
+                </a>
+            </div>
+
+            <div class="search-box">
+                <span class="search-label">Поиск</span>
+                <input type="text" placeholder="Найти достопримечательность">
+                <a href="index.html#popular-section" class="search-btn">Найти</a>
+            </div>
+
+            <nav class="header-actions">
+                <a href="index.html#popular-section" class="nav-button">Популярные достопримечательности</a>
+                <a href="profile.html" class="nav-button">Личный кабинет</a>
+                <a href="login.html" class="nav-button">Войти</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="landmark-page">
+        <article class="landmark-full">
+            <h1 class="landmark-heading">Ландшафтный парк «Луна»</h1>
+            <p class="landmark-cat">Категория: Природный объект</p>
+
+            <img src="./images/1.png" alt="Ландшафтный парк Луна" class="landmark-main-img">
+
+            <div class="landmark-text">
+                <p>Ландшафтный парк «Луна» расположен в посёлке Нижняя Павловка Оренбургского района. Это уютная зона отдыха с живописным водоёмом, деревянными теремами, резными беседками и прогулочными мостиками.</p>
+                <p>На территории парка высажены хвойные и лиственные деревья, оборудованы смотровые площадки и места для семейного отдыха на природе в любое время года.</p>
+            </div>
+        </article>
+
+        <section class="comments-section">
+            <h2>Комментарии путешественников</h2>
+
+            <div class="comment-card">
+                <div class="comment-header">
+                    <strong>Алексей Смирнов</strong>
+                    <span>14.12.2026</span>
+                </div>
+                <p>Очень красивое и тихое место недалеко от города. Отлично подходит для прогулок на выходных!</p>
+            </div>
+
+            <div class="comment-card">
+                <div class="comment-header">
+                    <strong>Мария Козлова</strong>
+                    <span>16.12.2026</span>
+                </div>
+                <p>Понравились деревянные постройки и вид на озеро. Летом и зимой здесь совершенно разная, но одинаково сказочная атмосфера.</p>
+            </div>
+
+            <div class="comment-card">
+                <div class="comment-header">
+                    <strong>Дмитрий Волков</strong>
+                    <span>19.12.2026</span>
+                </div>
+                <p>Удобный подъезд на машине, чистая территория. Рекомендую приехать ближе к закату ради красивых фотографий.</p>
+            </div>
+        </section>
+
+        <section class="correction-box">
+            <h2>Предложить исправление</h2>
+            <form class="auth-form" action="#">
+                <label for="corr-name">Ваше имя</label>
+                <input type="text" id="corr-name" placeholder="Введите ваше имя" required>
+
+                <label for="corr-email">E-mail для связи</label>
+                <input type="email" id="corr-email" placeholder="Введите e-mail" required>
+
+                <label for="corr-text">Что нужно исправить или дополнить?</label>
+                <textarea id="corr-text" rows="4" placeholder="Опишите неточность или добавьте новую информацию..." required></textarea>
+
+                <button type="submit" class="submit-button">Отправить исправление</button>
+            </form>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <p>Телефон: 8-800-765-43-21</p>
+        <p>E-mail: info@orenlandmarks.ru</p>
+        <nav class="footer-nav">
+            <a href="index.html">главная</a>
+            <a href="login.html">вход</a>
+            <a href="register.html">регистрация</a>
+            <a href="profile.html">личный кабинет</a>
+            <a href="landmark.html">страница достопримечательности</a>
+            <a href="admin.html">административная панель</a>
+            <a href="index_dark.html">главная - тёмная тема</a>
+        </nav>
+    </footer>
+</body>
+
+</html>
